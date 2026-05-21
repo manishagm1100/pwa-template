@@ -1,0 +1,12 @@
+1. instillation commands
+  npx create-next-app@latest projectName
+  
+2. for pwa 
+    npm i next-pwa
+3. generate manifest files and put icons take help from link below
+
+manifest-generator
+        https://www.mridul.tech/tools/manifest-generator
+
+note:
+    while generating the icons  put the icons name pattern as provided for easier set other you have to change the name of every icons name from code        
